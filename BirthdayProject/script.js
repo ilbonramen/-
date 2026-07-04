@@ -343,7 +343,7 @@ function showFaceWarp(onComplete) {
 const LETTER_TEXT = `은정누나 
 아프지 마시고
 항상 챙겨주셔서 감사해요
-최김민수는 항상 은정누나와 함께할게연
+최김민수는 항상 은정누나와 함께한다
 건강하세요 생신 ㄹㅇ 축하드려요
 
 -민수-`;
